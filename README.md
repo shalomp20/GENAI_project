@@ -42,8 +42,16 @@ Seeds, prompts, masks and YOLO labels are kept for reproducibility.
 ## Repository contents
 
 - `drowning_synth.ipynb` – synthetic data generation pipeline (run on Colab, T4 GPU)
-- Generated images are stored in Google Drive, not in this repo.
+- `notebooks/02_people_v7c.ipynb` – adds swimmers and people in distress to beach
+  backgrounds with SDXL + ControlNet-OpenPose, verifies every person with YOLO-pose and
+  SAM, and writes YOLO labels (run on Kaggle, T4 GPU). Documentation:
+  [`docs/people_v7c.md`](docs/people_v7c.md)
+- Generated images are stored outside this repo (Google Drive / Kaggle outputs).
 
 ## Status
 
-Project proposal stage — no final results yet.
+Synthetic data generation in progress. The people-generation notebook (v7c) produces
+images with a fixed mix of swimmers and people in distress; in the latest pilot
+(7 images × 7 people) 46 of 49 people passed verification. It currently generates two
+classes (swimmer, active distress); the passive class is not generated yet.
+No detection results yet.
