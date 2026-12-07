@@ -1,0 +1,20 @@
+# Model weights and large archives (download on Kaggle, not stored in git)
+*.pt
+*.pth
+*.safetensors
+*.zip
+
+# Generated image folders from lab / production runs
+**/blind/
+**/composites/
+**/tiles/
+**/rejects/
+**/labels/
+__results___files/
+
+# Blind-review key: commit only after the manual review is filled
+review_key_*.csv
+
+# OS / notebook clutter
+.DS_Store
+.ipynb_checkpoints/

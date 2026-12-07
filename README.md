@@ -41,9 +41,16 @@ Seeds, prompts, masks and YOLO labels are kept for reproducibility.
 
 ## Repository contents
 
-- `drowning_synth.ipynb` – synthetic data generation pipeline (run on Colab, T4 GPU)
-- Generated images are stored in Google Drive, not in this repo.
+- `drowning_synth.ipynb` – early synthetic data generation pipeline (Colab, T4 GPU)
+- `notebooks/02_people_v7c.ipynb` – full-image people generation (v7c, Kaggle)
+- `notebooks/04_swimmers_crawl_methods.ipynb` – crawl-swimmer lab, 5 methods (swim_v1)
+- `notebooks/04_swimmers_crawl_v2.ipynb` – crawl-swimmer lab, `prompt_head` vs `blob_init` (swim_v2)
+- `results/swimlab/` – per-trial CSVs and comparison sheets for swim_v1 / swim_v2
+- `docs/swimlab_conclusions.md` – crawl-swimmer lab conclusions
+- Generated images and model weights are not stored in this repo.
 
 ## Status
 
-Project proposal stage — no final results yet.
+Synthetic generation pipeline in development. Crawl-swimmer lab done:
+`blob_init` (SDEdit from a sketch) selected for crawl swimmers (61% vs 18%
+automatic pass rate); blind manual review pending.
