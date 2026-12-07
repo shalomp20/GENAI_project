@@ -46,6 +46,7 @@ Seeds, prompts, masks and YOLO labels are kept for reproducibility.
 - `notebooks/02_people_v8.ipynb` – full-image people generation, crawl swimmers via `blob_init` (v8, Kaggle)
 - `notebooks/04_swimmers_crawl_methods.ipynb` – crawl-swimmer lab, 5 methods (swim_v1)
 - `notebooks/04_swimmers_crawl_v2.ipynb` – crawl-swimmer lab, `prompt_head` vs `blob_init` (swim_v2)
+- `notebooks/05_distress_ghost_lab.ipynb` – distress lab: which generation setting causes "ghost" (translucent) people (dis_v1)
 - `results/swimlab/` – per-trial CSVs and comparison sheets for swim_v1 / swim_v2
 - `docs/swimlab_conclusions.md` – crawl-swimmer lab conclusions
 - Generated images and model weights are not stored in this repo.
