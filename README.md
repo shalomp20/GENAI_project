@@ -44,11 +44,13 @@ Seeds, prompts, masks and YOLO labels are kept for reproducibility.
 - `drowning_synth.ipynb` – early synthetic data generation pipeline (Colab, T4 GPU)
 - `notebooks/02_people_v7c.ipynb` – full-image people generation (v7c, Kaggle)
 - `notebooks/02_people_v8.ipynb` – full-image people generation, crawl swimmers via `blob_init` (v8, Kaggle)
+- `notebooks/02_people_v9.ipynb` – v8 + distress poses with the `prompt_solid` prompt/negative from lab 05 (v9)
 - `notebooks/04_swimmers_crawl_methods.ipynb` – crawl-swimmer lab, 5 methods (swim_v1)
 - `notebooks/04_swimmers_crawl_v2.ipynb` – crawl-swimmer lab, `prompt_head` vs `blob_init` (swim_v2)
 - `notebooks/05_distress_ghost_lab.ipynb` – distress lab: which generation setting causes "ghost" (translucent) people (dis_v1)
 - `results/swimlab/` – per-trial CSVs and comparison sheets for swim_v1 / swim_v2
 - `docs/swimlab_conclusions.md` – crawl-swimmer lab conclusions
+- `docs/distress_lab_conclusions.md` – distress "ghost" lab conclusions
 - Generated images and model weights are not stored in this repo.
 
 ## Status
