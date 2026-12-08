@@ -53,10 +53,11 @@ Seeds, prompts, masks and YOLO labels are kept for reproducibility.
 - `results/swimlab/` – per-trial CSVs and comparison sheets for swim_v1 / swim_v2
 - `docs/swimlab_conclusions.md` – crawl-swimmer lab conclusions
 - `docs/distress_lab_conclusions.md` – distress "ghost" lab conclusions
+- `docs/pipeline_v10_dataset_conclusions.md` – v10 pilot, ds_v1 dataset check, decisions and production plan
 - Generated images and model weights are not stored in this repo.
 
 ## Status
 
-Synthetic generation pipeline in development. Crawl-swimmer lab done:
-`blob_init` (SDEdit from a sketch) selected for crawl swimmers (61% vs 18%
-automatic pass rate); blind manual review pending.
+Synthetic generation pipeline ready for production (02 v10 + 03 dataset builder).
+Crawl swimmers via `blob_init` (lab 04); distress and waving via an "opaque" prompt (lab 05).
+Next: production batches on Kaggle; real labeled beach images (dev/test) still to be collected.
