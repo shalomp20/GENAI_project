@@ -9,7 +9,7 @@
 | "זקוף = מצוקה" (קיצור דרך, A2 ניצח את A1) | חוזרים שחיינים זקופים: `standing` ו-`treading` |
 | אין אנשים קרובים לחוף | bin חדש `XL` (95–130 px/m) |
 | ים × תאורה לא מאוזן | הרקעים נבחרים בסבב בין הצירופים |
-| ה-val קטן מדי (2 תמונות) | 100 תמונות ו-`VAL_FRAC = 0.20`, כלומר כ-20 תמונות ב-val |
+| ה-val קטן מדי (2 תמונות), ושימש גם לבחירת `best.pt` | 100 תמונות: train כ-65, **val כ-20** (לבחירת מודל), **test כ-15** (נעול, רק לדיווח הסופי). החלוקה לפי רקע |
 
 ## המחברות
 | מחברת | מה היא עושה | חומרה | זמן משוער |
@@ -44,7 +44,7 @@
 ### שלב 3: הדאטהסט (03)
 1. `03_build_dataset_b1.ipynb`. **Input:** הפלט האחרון של `02_people_b1` והפלט של `01_backgrounds`. CPU.
 2. Run All → מסתכלים בגיליון החשודים ובגיליון האקראי → ממלאים `BAD_PERSONS` / `BAD_IMAGES` → Run All שוב.
-3. הפלט: `beachguard_synth_ds_b1.zip`, `manifest_ds_b1.csv`, `persons_clean_ds_b1.csv`.
+3. הפלט: `beachguard_synth_ds_b1.zip` (עם `images/{train,val,test}`, ו-`data.yaml` כולל `test:`), `manifest_ds_b1.csv`, `persons_clean_ds_b1.csv`.
 
 ### שלב 4: EDA ו-baseline
 - `06_eda_b1.ipynb`. **Input:** הפלט של 03 ושל 02. כדאי לבדוק שהבעיות מהטבלה למעלה אכן נפתרו.
