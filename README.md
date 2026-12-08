@@ -45,6 +45,7 @@ Seeds, prompts, masks and YOLO labels are kept for reproducibility.
 - `notebooks/02_people_v7c.ipynb` – full-image people generation (v7c, Kaggle)
 - `notebooks/02_people_v8.ipynb` – full-image people generation, crawl swimmers via `blob_init` (v8, Kaggle)
 - `notebooks/02_people_v9.ipynb` – v8 + distress poses with the `prompt_solid` prompt/negative from lab 05 (v9)
+- `notebooks/02_people_v10.ipynb` – v9 + waving gets the same opaque prompt/negative (v10)
 - `notebooks/04_swimmers_crawl_methods.ipynb` – crawl-swimmer lab, 5 methods (swim_v1)
 - `notebooks/04_swimmers_crawl_v2.ipynb` – crawl-swimmer lab, `prompt_head` vs `blob_init` (swim_v2)
 - `notebooks/05_distress_ghost_lab.ipynb` – distress lab: which generation setting causes "ghost" (translucent) people (dis_v1)
