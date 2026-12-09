@@ -18,6 +18,7 @@
 | `03_build_dataset_b1` | בדיקה בעין, וחלוקה ל-train ו-val לפי רקע | CPU | דקות |
 | `06_eda_b1` | EDA על ds_b1 | CPU | דקה |
 | `07_baseline_A_b1` | Baseline A על ds_b1 | CPU או GPU | כמה דקות |
+| `07b_baseline_A3_pool_b1` | Baseline A3: מודל הבריכה מ-Roboflow דרך API, בלי אימון | CPU + Internet + secret `ROBOFLOW_API_KEY` | כ-10–20 דקות (קריאות API) |
 
 מחברת 01 (הרקעים) לא משתנה. משתמשים בפלט הקיים שלה.
 
@@ -49,6 +50,7 @@
 ### שלב 4: EDA ו-baseline
 - `06_eda_b1.ipynb`. **Input:** הפלט של 03 ושל 02. כדאי לבדוק שהבעיות מהטבלה למעלה אכן נפתרו.
 - `07_baseline_A_b1.ipynb`. **Input:** הפלט של 03. נותן את המספרים החדשים שצריך לנצח.
+- `07b_baseline_A3_pool_b1.ipynb`. **Input:** הפלט של 03 (ואופציונלית הפלט של 07, לטבלה משותפת). מריץ את מודל הבריכה [Swimming and Drowning Detection](https://universe.roboflow.com/university-g3h71/swimming-and-drowning-detection) על כל התמונה ועל חלונות של 640px. ההוראות בתא הראשון.
 
 ### שיתוף עם השותף
 מהפלט של 03 יוצרים Dataset (**New Dataset → Notebook output → 03_build_dataset_b1**), משתפים אותו דרך Settings → Sharing, והשותף מצרף אותו ל-07 או לאימון.
