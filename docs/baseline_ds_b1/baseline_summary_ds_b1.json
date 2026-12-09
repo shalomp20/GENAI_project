@@ -1,0 +1,166 @@
+{
+  "ds_version": "ds_b1",
+  "det_models": [
+    "yolo11s-pose.pt",
+    "yolo11s.pt"
+  ],
+  "pose_model": "yolo11s-pose.pt",
+  "main_run": "yolo11s@1344",
+  "conf": 0.25,
+  "iou_match": 0.3,
+  "images": 105,
+  "people": 491,
+  "distress": 177,
+  "detection": [
+    {
+      "run": "yolo11s-pose@640",
+      "recall": 0.0,
+      "precision": 0.0,
+      "FP_per_img": 0.019,
+      "AP_at_match_iou": 0.002
+    },
+    {
+      "run": "yolo11s-pose@1344",
+      "recall": 0.055,
+      "precision": 1.0,
+      "FP_per_img": 0.0,
+      "AP_at_match_iou": 0.102
+    },
+    {
+      "run": "yolo11s@640",
+      "recall": 0.642,
+      "precision": 0.9,
+      "FP_per_img": 0.333,
+      "AP_at_match_iou": 0.737
+    },
+    {
+      "run": "yolo11s@1344",
+      "recall": 0.91,
+      "precision": 0.933,
+      "FP_per_img": 0.305,
+      "AP_at_match_iou": 0.946
+    }
+  ],
+  "classification": [
+    {
+      "run": "yolo11s-pose@640",
+      "rule": "A1",
+      "swimmer_recall": 0.0,
+      "swimmer_precision": 0.0,
+      "distress_recall": 0.0,
+      "distress_precision": 0.0,
+      "distress_F1": 0.0,
+      "cls_acc_on_detected": NaN
+    },
+    {
+      "run": "yolo11s-pose@640",
+      "rule": "A2",
+      "swimmer_recall": 0.0,
+      "swimmer_precision": 0.0,
+      "distress_recall": 0.0,
+      "distress_precision": 0.0,
+      "distress_F1": 0.0,
+      "cls_acc_on_detected": NaN
+    },
+    {
+      "run": "yolo11s-pose@1344",
+      "rule": "A1",
+      "swimmer_recall": 0.016,
+      "swimmer_precision": 1.0,
+      "distress_recall": 0.068,
+      "distress_precision": 0.545,
+      "distress_F1": 0.121,
+      "cls_acc_on_detected": 0.63
+    },
+    {
+      "run": "yolo11s-pose@1344",
+      "rule": "A2",
+      "swimmer_recall": 0.0,
+      "swimmer_precision": 0.0,
+      "distress_recall": 0.068,
+      "distress_precision": 0.444,
+      "distress_F1": 0.118,
+      "cls_acc_on_detected": 0.444
+    },
+    {
+      "run": "yolo11s@640",
+      "rule": "A1",
+      "swimmer_recall": 0.525,
+      "swimmer_precision": 0.932,
+      "distress_recall": 0.486,
+      "distress_precision": 0.497,
+      "distress_F1": 0.491,
+      "cls_acc_on_detected": 0.797
+    },
+    {
+      "run": "yolo11s@640",
+      "rule": "A2",
+      "swimmer_recall": 0.283,
+      "swimmer_precision": 0.989,
+      "distress_recall": 0.514,
+      "distress_precision": 0.35,
+      "distress_F1": 0.416,
+      "cls_acc_on_detected": 0.571
+    },
+    {
+      "run": "yolo11s@1344",
+      "rule": "A1",
+      "swimmer_recall": 0.72,
+      "swimmer_precision": 0.908,
+      "distress_recall": 0.78,
+      "distress_precision": 0.6,
+      "distress_F1": 0.678,
+      "cls_acc_on_detected": 0.814
+    },
+    {
+      "run": "yolo11s@1344",
+      "rule": "A2",
+      "swimmer_recall": 0.5,
+      "swimmer_precision": 0.969,
+      "distress_recall": 0.831,
+      "distress_precision": 0.464,
+      "distress_F1": 0.595,
+      "cls_acc_on_detected": 0.68
+    }
+  ],
+  "recall_per_bin": {
+    "yolo11s-pose@640": {
+      "L": 0.0,
+      "M": 0.0,
+      "S": 0.0
+    },
+    "yolo11s-pose@1344": {
+      "L": 0.178,
+      "M": 0.065,
+      "S": 0.0
+    },
+    "yolo11s@640": {
+      "L": 0.685,
+      "M": 0.694,
+      "S": 0.569
+    },
+    "yolo11s@1344": {
+      "L": 0.959,
+      "M": 0.926,
+      "S": 0.876
+    }
+  },
+  "detected_share_distress_per_pose": {
+    "A1": {
+      "crawl": 0.035,
+      "distress_1arm": 0.933,
+      "distress_2arms": 0.919,
+      "standing": 0.015,
+      "treading": 0.019,
+      "waving": 1.0
+    },
+    "A2": {
+      "crawl": 0.018,
+      "distress_1arm": 0.987,
+      "distress_2arms": 0.986,
+      "standing": 0.862,
+      "treading": 0.5,
+      "waving": 0.848
+    }
+  }
+}
