@@ -1,0 +1,31 @@
+{
+  "ds_version": "ds_v1",
+  "sources": [
+    "pose_v10"
+  ],
+  "images": 13,
+  "negatives": 1,
+  "backgrounds": 13,
+  "people": 82,
+  "distress": 36,
+  "distress_pct": 43.9,
+  "per_split": {
+    "train": {
+      "images": 11,
+      "people": 68,
+      "distress": 30
+    },
+    "val": {
+      "images": 2,
+      "people": 14,
+      "distress": 6
+    }
+  },
+  "people_per_image_mean": 6.83,
+  "box_long_px_median": 33.1,
+  "pct_below_tiny_at_imgsz": 14.6,
+  "pct_below_small_original": 46.3,
+  "bg_leak": 0,
+  "near_dup_pairs_cross_split": 0,
+  "acceptance_rate": 0.976
+}

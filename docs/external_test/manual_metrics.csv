@@ -1,0 +1,7 @@
+gen,run,people,distress,det_recall,det_precision,FP_not_person,distress_recall,distress_precision,distress_F1,swimmer_as_distress,distress_as_swimmer
+ALL,A1,214,40,0.939,0.99,2,0.975,0.429,0.595,51,0
+ALL,B,214,40,0.949,0.927,16,0.575,0.742,0.648,4,16
+gemini,A1,145,26,0.986,1.0,0,1.0,0.426,0.598,35,0
+gemini,B,145,26,0.938,0.971,4,0.808,0.724,0.764,4,5
+gpt,A1,69,14,0.841,0.967,2,0.929,0.433,0.591,16,0
+gpt,B,69,14,0.971,0.848,12,0.143,1.0,0.25,0,11
