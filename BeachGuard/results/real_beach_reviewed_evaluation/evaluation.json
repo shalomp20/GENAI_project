@@ -1,0 +1,113 @@
+{
+  "protocol": "Confidence >=0.25; greedy descending-confidence one-to-one IoU matching; duplicate detections count as FP. Uncertain boxes ignored only if IoU >= matching threshold, after positive matching. Water-only view excludes matched land boxes; this does not measure water/land classification.",
+  "review": "User verbally confirmed all ten images and completeness; original export flags retained unchanged. Prior exposure to predictions; small development sample, not independent final test.",
+  "counts": {
+    "person_in_water": 116,
+    "uncertain": 1,
+    "person_on_land": 30
+  },
+  "metrics": [
+    {
+      "imgsz": 640,
+      "iou": 0.3,
+      "scope": "all_people",
+      "GT": 146,
+      "TP": 36,
+      "FN": 110,
+      "ignored_predictions": 1,
+      "FP": 3,
+      "recall": 0.2465753424657534,
+      "precision": 0.9230769230769231,
+      "F1": 0.3891891891891892
+    },
+    {
+      "imgsz": 640,
+      "iou": 0.3,
+      "scope": "water_people_land_excluded",
+      "GT": 116,
+      "TP": 33,
+      "FN": 83,
+      "ignored_predictions": 4,
+      "FP": 3,
+      "recall": 0.28448275862068967,
+      "precision": 0.9166666666666666,
+      "F1": 0.4342105263157895
+    },
+    {
+      "imgsz": 640,
+      "iou": 0.5,
+      "scope": "all_people",
+      "GT": 146,
+      "TP": 27,
+      "FN": 119,
+      "ignored_predictions": 1,
+      "FP": 12,
+      "recall": 0.18493150684931506,
+      "precision": 0.6923076923076923,
+      "F1": 0.2918918918918919
+    },
+    {
+      "imgsz": 640,
+      "iou": 0.5,
+      "scope": "water_people_land_excluded",
+      "GT": 116,
+      "TP": 25,
+      "FN": 91,
+      "ignored_predictions": 3,
+      "FP": 12,
+      "recall": 0.21551724137931033,
+      "precision": 0.6756756756756757,
+      "F1": 0.32679738562091504
+    },
+    {
+      "imgsz": 1344,
+      "iou": 0.3,
+      "scope": "all_people",
+      "GT": 146,
+      "TP": 52,
+      "FN": 94,
+      "FP": 11,
+      "recall": 0.3561643835616438,
+      "precision": 0.8253968253968254,
+      "F1": 0.49760765550239233
+    },
+    {
+      "imgsz": 1344,
+      "iou": 0.3,
+      "scope": "water_people_land_excluded",
+      "GT": 116,
+      "TP": 49,
+      "FN": 67,
+      "FP": 11,
+      "ignored_predictions": 3,
+      "recall": 0.4224137931034483,
+      "precision": 0.8166666666666667,
+      "F1": 0.5568181818181818
+    },
+    {
+      "imgsz": 1344,
+      "iou": 0.5,
+      "scope": "all_people",
+      "GT": 146,
+      "TP": 36,
+      "FP": 27,
+      "FN": 110,
+      "recall": 0.2465753424657534,
+      "precision": 0.5714285714285714,
+      "F1": 0.3444976076555024
+    },
+    {
+      "imgsz": 1344,
+      "iou": 0.5,
+      "scope": "water_people_land_excluded",
+      "GT": 116,
+      "TP": 33,
+      "FP": 27,
+      "FN": 83,
+      "ignored_predictions": 3,
+      "recall": 0.28448275862068967,
+      "precision": 0.55,
+      "F1": 0.375
+    }
+  ]
+}

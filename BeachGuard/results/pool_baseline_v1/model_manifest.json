@@ -1,0 +1,17 @@
+{
+  "repo": "tonett/drowningv1",
+  "file": "best.pt",
+  "resolved_revision": "4a4181fec03e6d3258f34ab9a999fdb3d23a87da",
+  "sha256": "522802c28d4e76b6a85810d7b3752110c36a3c99e05a1d9b588f4ccc35150be2",
+  "bytes": 52032018,
+  "names": {
+    "0": "drowning",
+    "1": "swimming"
+  },
+  "canonical_map": {
+    "0": 1,
+    "1": 0
+  },
+  "task": "detect",
+  "provenance": "Creator describes pool use; source composition not independently verified"
+}

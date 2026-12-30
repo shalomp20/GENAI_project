@@ -1,0 +1,23 @@
+{
+  "detector": "yolo11s.pt",
+  "size": 1344,
+  "pool_size": 640,
+  "detection_conf": 0.25,
+  "pool_conf": 0.25,
+  "nms": 0.6,
+  "match": 0.3,
+  "primary": 1.5,
+  "scales": [
+    1.5,
+    1.0,
+    2.0
+  ],
+  "source": "shalomp20/GENAI_project@b56cb95643e6d994e7c63089e364a5c930f7ce8e",
+  "pool_repo": "tonett/drowningv1",
+  "revision": "4a4181fec03e6d3258f34ab9a999fdb3d23a87da",
+  "ultralytics": "8.4.267",
+  "torch": "2.11.0+cu130",
+  "device": 0,
+  "pool_sha256": "522802c28d4e76b6a85810d7b3752110c36a3c99e05a1d9b588f4ccc35150be2",
+  "detector_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5"
+}

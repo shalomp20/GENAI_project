@@ -1,0 +1,1743 @@
+{
+  "status": "HUMAN_REVIEW_EXPORT",
+  "prior_model_exposure": true,
+  "images": [
+    {
+      "filename": "pexels-fmeloooo-37402629.jpg",
+      "width": 7606,
+      "height": 4112,
+      "sha256": "db7317f8b1c26e6a139437062ff84e0878b7f8241a4ea25aa4d834cb8abd1452",
+      "status": "draft_needs_review",
+      "complete_count_verified": false,
+      "notes": [],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4642857142857143,
+            0.2998678996036988,
+            0.5092857142857142,
+            0.4002642007926024
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.27,
+            0.5138705416116248,
+            0.3028571428571429,
+            0.5878467635402906
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 3,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5821428571428572,
+            0.5085865257595773,
+            0.6142857142857143,
+            0.6023778071334214
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 4,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6921428571428572,
+            0.5468956406869221,
+            0.745,
+            0.71334214002642
+          ],
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "filename": "pexels-kalia-chan-5079244-6433586.jpg",
+      "width": 3535,
+      "height": 2357,
+      "sha256": "01b6289169474360e5c0abd23f57efe10ca9357290522f1b944543fcd455d921",
+      "status": "draft_needs_review",
+      "complete_count_verified": false,
+      "notes": [],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0,
+            0.6227224008574491,
+            0.027857142857142858,
+            0.6859592711682744
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.22142857142857142,
+            0.5326902465166131,
+            0.25,
+            0.5766345123258306
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 3,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.2735714285714286,
+            0.5112540192926045,
+            0.30214285714285716,
+            0.5584137191854234
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 4,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4607142857142857,
+            0.5241157556270096,
+            0.49857142857142855,
+            0.6838156484458735
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 5,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.565,
+            0.6334405144694534,
+            0.6857142857142857,
+            0.6806002143622722
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 6,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6278571428571429,
+            0.5401929260450161,
+            0.6528571428571428,
+            0.572347266881029
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 7,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.9328571428571428,
+            0.5080385852090032,
+            0.9771428571428571,
+            0.5777063236870311
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 8,
+          "category": "uncertain",
+          "bbox_normalized": [
+            0.85,
+            0.8670953912111469,
+            0.9142857142857143,
+            1
+          ],
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "filename": "pexels_12698625.jpg",
+      "width": 2661,
+      "height": 3992,
+      "sha256": "d5a2d501a1379cb2554b5a0f53125d56a035b0da9b6a6f5fab001c82a5436654",
+      "status": "draft_needs_review",
+      "complete_count_verified": false,
+      "notes": [],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.21145975443383355,
+            0.4027272727272727,
+            0.24965893587994542,
+            0.42363636363636364
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.582537517053206,
+            0.40454545454545454,
+            0.6084583901773534,
+            0.42272727272727273
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 3,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4461118690313779,
+            0.46454545454545454,
+            0.5593451568894953,
+            0.5172727272727272
+          ],
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "filename": "pexels_2277379.jpg",
+      "width": 4873,
+      "height": 3249,
+      "sha256": "f731345ba95265c48a8ee8d5abba79d4c3613f39329c22b0df6546cb55ac700b",
+      "status": "draft_needs_review",
+      "complete_count_verified": false,
+      "notes": [],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.2857142857142857,
+            0.4715969989281886,
+            0.32071428571428573,
+            0.5144694533762058
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.30857142857142855,
+            0.47266881028938906,
+            0.3357142857142857,
+            0.5144694533762058
+          ],
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "filename": "pexels_28191287.jpg",
+      "width": 4585,
+      "height": 3057,
+      "sha256": "f5ad623450eabcf456af75908c24996ec0c91a8098e72ddeed08972c8685af04",
+      "status": "draft_needs_review",
+      "complete_count_verified": false,
+      "notes": [
+        "Shoreline cases ambiguous; review all people on wet sand and cropped right edge."
+      ],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.22642857142857142,
+            0.3633440514469453,
+            0.23785714285714285,
+            0.3804930332261522
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.23285714285714285,
+            0.3804930332261522,
+            0.24571428571428572,
+            0.4105037513397642
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 3,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.2507142857142857,
+            0.38478027867095393,
+            0.26785714285714285,
+            0.4137191854233655
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 4,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.27,
+            0.3590568060021436,
+            0.28285714285714286,
+            0.3879957127545552
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 5,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.18,
+            0.38692390139335475,
+            0.195,
+            0.42336548767416937
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 6,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4035714285714286,
+            0.4008574490889603,
+            0.41785714285714287,
+            0.4255091103965702
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 7,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.47928571428571426,
+            0.43515541264737406,
+            0.49,
+            0.45444801714898175
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 8,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.48857142857142855,
+            0.4437299035369775,
+            0.49857142857142855,
+            0.4640943193997856
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 9,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5521428571428572,
+            0.48767416934619506,
+            0.565,
+            0.5133976420150054
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 10,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5757142857142857,
+            0.48017148981779206,
+            0.5892857142857143,
+            0.5026795284030011
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 11,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6528571428571428,
+            0.4983922829581994,
+            0.6635714285714286,
+            0.5230439442658092
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 12,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.7328571428571429,
+            0.48981779206859594,
+            0.7478571428571429,
+            0.5112540192926045
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 13,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8328571428571429,
+            0.4887459807073955,
+            0.8471428571428572,
+            0.5101822079314041
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 14,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8492857142857143,
+            0.5187566988210075,
+            0.8628571428571429,
+            0.5401929260450161
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 15,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8914285714285715,
+            0.4694533762057878,
+            0.905,
+            0.4919614147909968
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 16,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8628571428571429,
+            0.4190782422293676,
+            0.8771428571428571,
+            0.43837084673097537
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 17,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8035714285714286,
+            0.41479099678456594,
+            0.8171428571428572,
+            0.4340836012861736
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 18,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8271428571428572,
+            0.2647374062165059,
+            0.84,
+            0.2829581993569132
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 19,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.7042857142857143,
+            0.564844587352626,
+            0.72,
+            0.6012861736334405
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 20,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4764285714285714,
+            0.5348338692390139,
+            0.4957142857142857,
+            0.594855305466238
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 21,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.9664285714285714,
+            0.7213290460878885,
+            0.9864285714285714,
+            0.759914255091104
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 22,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.037142857142857144,
+            0.39978563772775993,
+            0.06,
+            0.4490889603429796
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 23,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.145,
+            0.42336548767416937,
+            0.15857142857142856,
+            0.4683815648445874
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 24,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.15357142857142858,
+            0.4137191854233655,
+            0.17142857142857143,
+            0.4608788853161844
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 25,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.315,
+            0.5337620578778135,
+            0.3385714285714286,
+            0.6087888531618435
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 26,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.35285714285714287,
+            0.5316184351554126,
+            0.3757142857142857,
+            0.6087888531618435
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 27,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.49214285714285716,
+            0.6345123258306538,
+            0.5128571428571429,
+            0.6966773847802786
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 28,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.6071428571428571,
+            0.6184351554126474,
+            0.6242857142857143,
+            0.7116827438370846
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 29,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.6207142857142857,
+            0.6227224008574491,
+            0.6371428571428571,
+            0.714898177920686
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 30,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.9328571428571428,
+            0.7502679528403001,
+            0.9714285714285714,
+            0.827438370846731
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 31,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.9621428571428572,
+            0.7781350482315113,
+            0.9842857142857143,
+            0.8306538049303323
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 32,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.011428571428571429,
+            0.6162915326902465,
+            0.03857142857142857,
+            0.6966773847802786
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 33,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.13285714285714287,
+            0.6956055734190782,
+            0.1657142857142857,
+            0.7577706323687031
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 34,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.09142857142857143,
+            0.9078242229367631,
+            0.115,
+            0.9614147909967846
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 35,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.10571428571428572,
+            0.9110396570203644,
+            0.13285714285714287,
+            0.9742765273311897
+          ],
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "filename": "pexels_30206077.jpg",
+      "width": 4000,
+      "height": 6000,
+      "sha256": "23ddd7ad1b67b2d76df923f413c5b0ca4146e9bc6683934dc7b69b8e61f3a088",
+      "status": "draft_needs_review",
+      "complete_count_verified": false,
+      "notes": [
+        "Tiny overlapping heads; inspect original at full resolution before finalizing."
+      ],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.31923601637107774,
+            0.5827272727272728,
+            0.3383356070941337,
+            0.5981818181818181
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.339699863574352,
+            0.5827272727272728,
+            0.3587994542974079,
+            0.5981818181818181
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 3,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.3587994542974079,
+            0.5854545454545454,
+            0.37517053206002726,
+            0.5990909090909091
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 4,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.37244201909959074,
+            0.5845454545454546,
+            0.3888130968622101,
+            0.6
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 5,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.43519781718963163,
+            0.5836363636363636,
+            0.45702592087312416,
+            0.5990909090909091
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 6,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5156889495225102,
+            0.5963636363636363,
+            0.5361527967257844,
+            0.61
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 7,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5907230559345157,
+            0.5863636363636363,
+            0.6098226466575716,
+            0.6036363636363636
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 8,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.645293315143247,
+            0.5909090909090909,
+            0.6712141882673943,
+            0.6136363636363636
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 9,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6780354706684857,
+            0.5863636363636363,
+            0.6984993178717599,
+            0.6036363636363636
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 10,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6930422919508867,
+            0.5818181818181818,
+            0.7148703956343793,
+            0.6
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 11,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.7107776261937244,
+            0.5936363636363636,
+            0.7298772169167803,
+            0.610909090909091
+          ],
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "filename": "pexels_4784697.jpg",
+      "width": 9000,
+      "height": 7199,
+      "sha256": "b20011116a9a67a758eb266e3f5d66bd6a16c1c222875fb5319af6c3ca5d9031",
+      "status": "draft_needs_review",
+      "complete_count_verified": false,
+      "notes": [
+        "Dense scene; complete-count audit required, especially overlapping adults and children."
+      ],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5367272727272727,
+            0.042727272727272725,
+            0.5570909090909091,
+            0.08
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5563636363636364,
+            0.057272727272727274,
+            0.5825454545454546,
+            0.09545454545454546
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 3,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4596363636363636,
+            0.10363636363636364,
+            0.48,
+            0.13636363636363635
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 4,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5083636363636364,
+            0.13090909090909092,
+            0.5272727272727272,
+            0.15818181818181817
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 5,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5432727272727272,
+            0.12,
+            0.568,
+            0.16818181818181818
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 6,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6123636363636363,
+            0.11090909090909092,
+            0.632,
+            0.13818181818181818
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 7,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6581818181818182,
+            0.10181818181818182,
+            0.6887272727272727,
+            0.13090909090909092
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 8,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.7614545454545455,
+            0.15,
+            0.8058181818181818,
+            0.18818181818181817
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 9,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.7934545454545454,
+            0.16727272727272727,
+            0.8261818181818181,
+            0.20363636363636364
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 10,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4254545454545455,
+            0.16272727272727272,
+            0.464,
+            0.19363636363636363
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 11,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.48,
+            0.17363636363636364,
+            0.5010909090909091,
+            0.21727272727272728
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 12,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6327272727272727,
+            0.1918181818181818,
+            0.6974545454545454,
+            0.22272727272727272
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 13,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.602909090909091,
+            0.23727272727272727,
+            0.6443636363636364,
+            0.26636363636363636
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 14,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6261818181818182,
+            0.2609090909090909,
+            0.6494545454545455,
+            0.2909090909090909
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 15,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.7330909090909091,
+            0.26454545454545453,
+            0.7898181818181819,
+            0.3
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 16,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.7127272727272728,
+            0.2927272727272727,
+            0.7454545454545455,
+            0.3245454545454545
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 17,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5061818181818182,
+            0.28363636363636363,
+            0.5461818181818182,
+            0.3236363636363636
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 18,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.3541818181818182,
+            0.33181818181818185,
+            0.4050909090909091,
+            0.37727272727272726
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 19,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4290909090909091,
+            0.3336363636363636,
+            0.464,
+            0.38272727272727275
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 20,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4334545454545455,
+            0.35454545454545455,
+            0.46836363636363637,
+            0.41
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 21,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5105454545454545,
+            0.40636363636363637,
+            0.5316363636363637,
+            0.44181818181818183
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 22,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6065454545454545,
+            0.39181818181818184,
+            0.6392727272727273,
+            0.4381818181818182
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 23,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.6894545454545454,
+            0.3618181818181818,
+            0.7163636363636363,
+            0.3972727272727273
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 24,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8014545454545454,
+            0.43636363636363634,
+            0.8298181818181818,
+            0.47363636363636363
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 25,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.624,
+            0.44636363636363635,
+            0.6676363636363636,
+            0.48818181818181816
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 26,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5425454545454546,
+            0.4781818181818182,
+            0.5949090909090909,
+            0.5327272727272727
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 27,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.44436363636363635,
+            0.52,
+            0.5330909090909091,
+            0.5609090909090909
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 28,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.37745454545454543,
+            0.48818181818181816,
+            0.41454545454545455,
+            0.5381818181818182
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 29,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4072727272727273,
+            0.5545454545454546,
+            0.43927272727272726,
+            0.5963636363636363
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 30,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.39636363636363636,
+            0.5981818181818181,
+            0.4429090909090909,
+            0.6654545454545454
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 31,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.2210909090909091,
+            0.5127272727272727,
+            0.2421818181818182,
+            0.5781818181818181
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 32,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.16218181818181818,
+            0.49272727272727274,
+            0.20654545454545453,
+            0.5381818181818182
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 33,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.14836363636363636,
+            0.4127272727272727,
+            0.18981818181818183,
+            0.4890909090909091
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 34,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.22472727272727272,
+            0.6681818181818182,
+            0.2647272727272727,
+            0.7336363636363636
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 35,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4661818181818182,
+            0.6890909090909091,
+            0.5483636363636364,
+            0.7327272727272728
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 36,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8174545454545454,
+            0.5336363636363637,
+            0.8567272727272728,
+            0.5754545454545454
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 37,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.05090909090909091,
+            0.042727272727272725,
+            0.08145454545454546,
+            0.12181818181818181
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 38,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.08945454545454545,
+            0.06636363636363636,
+            0.12218181818181818,
+            0.14454545454545453
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 39,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.05018181818181818,
+            0.1690909090909091,
+            0.09236363636363637,
+            0.2690909090909091
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 40,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.19272727272727272,
+            0.7727272727272727,
+            0.248,
+            0.9254545454545454
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 41,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.28145454545454546,
+            0.7909090909090909,
+            0.3381818181818182,
+            0.86
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 42,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.34036363636363637,
+            0.7645454545454545,
+            0.37527272727272726,
+            0.8527272727272728
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 43,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.40145454545454545,
+            0.7554545454545455,
+            0.46545454545454545,
+            0.8936363636363637
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 44,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.4829090909090909,
+            0.75,
+            0.5287272727272727,
+            0.8945454545454545
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 45,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.5301818181818182,
+            0.7345454545454545,
+            0.5745454545454546,
+            0.8436363636363636
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 46,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.5767272727272728,
+            0.7354545454545455,
+            0.6305454545454545,
+            0.8536363636363636
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 47,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.6341818181818182,
+            0.7390909090909091,
+            0.6909090909090909,
+            0.8854545454545455
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 48,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.5207272727272727,
+            0.8281818181818181,
+            0.5890909090909091,
+            0.9272727272727272
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 49,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.5970909090909091,
+            0.8190909090909091,
+            0.6494545454545455,
+            0.9618181818181818
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 50,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.6443636363636364,
+            0.8481818181818181,
+            0.7018181818181818,
+            0.9881818181818182
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 51,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.7898181818181819,
+            0.7663636363636364,
+            0.8567272727272728,
+            0.9118181818181819
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 52,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.8378181818181818,
+            0.8354545454545454,
+            0.9069090909090909,
+            0.9754545454545455
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 53,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.8741818181818182,
+            0.7818181818181819,
+            0.9338181818181818,
+            0.9154545454545454
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 54,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.9156363636363636,
+            0.7954545454545454,
+            0.9607272727272728,
+            0.9236363636363636
+          ],
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "filename": "pexels_4819655.jpg",
+      "width": 3360,
+      "height": 5040,
+      "sha256": "dafe7fd4448c1edefefc3ad5f6b945143b3a5eaaf41ad0d44f76dc4ff81fda44",
+      "status": "draft_needs_review",
+      "complete_count_verified": false,
+      "notes": [
+        "Pier crowd not fully boxed: annotate separately or define an explicit out-of-scope region; possible buoy near 0.55,0.58 unclear."
+      ],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.21691678035470668,
+            0.7545454545454545,
+            0.252387448840382,
+            0.7809090909090909
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.30559345156889495,
+            0.7145454545454546,
+            0.39836289222373805,
+            0.7763636363636364
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 3,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.9795361527967258,
+            0.6381818181818182,
+            0.9986357435197817,
+            0.6572727272727272
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 5,
+          "category": "person_on_land",
+          "bbox_normalized": [
+            0.17189631650750342,
+            0.9454545454545454,
+            0.25102319236016374,
+            1
+          ],
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "filename": "pexels_4900564.jpg",
+      "width": 3561,
+      "height": 2356,
+      "sha256": "c6600a15b2f282548e0a5c9e85e4fc85bbd8e527c3995aa9990aa41517c2335d",
+      "status": "draft_needs_review",
+      "complete_count_verified": false,
+      "notes": [
+        "Blurred/composite-looking scene; several distant people uncertain, entire image requires review."
+      ],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.03571428571428571,
+            0.593952483801296,
+            0.05,
+            0.6241900647948164
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.2892857142857143,
+            0.5788336933045356,
+            0.30642857142857144,
+            0.6144708423326134
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 3,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.3435714285714286,
+            0.5637149028077754,
+            0.36357142857142855,
+            0.6339092872570194
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 4,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.40214285714285714,
+            0.5680345572354212,
+            0.42214285714285715,
+            0.6317494600431965
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 5,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.4878571428571429,
+            0.5896328293736501,
+            0.5107142857142857,
+            0.6382289416846653
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 6,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5042857142857143,
+            0.5701943844492441,
+            0.5364285714285715,
+            0.6360691144708424
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 7,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8014285714285714,
+            0.5529157667386609,
+            0.8264285714285714,
+            0.5907127429805615
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 12,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.58,
+            0.5777537796976242,
+            0.6,
+            0.5971922246220303
+          ],
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "filename": "pexels_5096831.jpg",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "16f9ec492b8d4f1ce0cb89cb8f80fbfa32ff6cc5250a3ea1a9da7b4bb393fb62",
+      "status": "draft_needs_review",
+      "complete_count_verified": true,
+      "notes": [],
+      "annotations": [
+        {
+          "id": 1,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.016428571428571428,
+            0.5080385852090032,
+            0.030714285714285715,
+            0.5284030010718114
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 2,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.023571428571428573,
+            0.5434083601286174,
+            0.04,
+            0.5637727759914255
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 3,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.33071428571428574,
+            0.5123258306538049,
+            0.3464285714285714,
+            0.5455519828510182
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 4,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.36857142857142855,
+            0.5230439442658092,
+            0.3792857142857143,
+            0.5423365487674169
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 5,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.3757142857142857,
+            0.5316184351554126,
+            0.3871428571428571,
+            0.5466237942122186
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 6,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.40285714285714286,
+            0.5251875669882101,
+            0.41214285714285714,
+            0.5423365487674169
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 7,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.445,
+            0.5080385852090032,
+            0.4585714285714286,
+            0.5294748124330118
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 8,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5257142857142857,
+            0.5359056806002144,
+            0.5407142857142857,
+            0.5562700964630225
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 9,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.5635714285714286,
+            0.5305466237942122,
+            0.5785714285714286,
+            0.5551982851018221
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 10,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.7957142857142857,
+            0.5091103965702036,
+            0.8071428571428572,
+            0.5273311897106109
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 11,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8271428571428572,
+            0.5155412647374062,
+            0.8457142857142858,
+            0.5369774919614148
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 12,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.8578571428571429,
+            0.5144694533762058,
+            0.8707142857142857,
+            0.5337620578778135
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 13,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.9864285714285714,
+            0.5005359056806002,
+            1,
+            0.5359056806002144
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 14,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.17857142857142858,
+            0.5112540192926045,
+            0.18857142857142858,
+            0.5251875669882101
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 15,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.22071428571428572,
+            0.5123258306538049,
+            0.2292857142857143,
+            0.5251875669882101
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 16,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.7392857142857143,
+            0.5155412647374062,
+            0.7485714285714286,
+            0.5273311897106109
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 17,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.945,
+            0.5080385852090032,
+            0.9542857142857143,
+            0.5241157556270096
+          ],
+          "reviewed": false
+        },
+        {
+          "id": 18,
+          "category": "person_in_water",
+          "bbox_normalized": [
+            0.9557142857142857,
+            0.5069667738478028,
+            0.9642857142857143,
+            0.5241157556270096
+          ],
+          "reviewed": false
+        }
+      ]
+    }
+  ]
+}

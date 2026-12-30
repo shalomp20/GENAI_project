@@ -1,0 +1,82 @@
+[
+  {
+    "id": "pexels-fmeloooo-37402629",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels-fmeloooo-37402629.jpg",
+    "filename": "pexels-fmeloooo-37402629.jpg",
+    "sha256": "db7317f8b1c26e6a139437062ff84e0878b7f8241a4ea25aa4d834cb8abd1452",
+    "width": 7606,
+    "height": 4112
+  },
+  {
+    "id": "pexels-kalia-chan-5079244-6433586",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels-kalia-chan-5079244-6433586.jpg",
+    "filename": "pexels-kalia-chan-5079244-6433586.jpg",
+    "sha256": "01b6289169474360e5c0abd23f57efe10ca9357290522f1b944543fcd455d921",
+    "width": 3535,
+    "height": 2357
+  },
+  {
+    "id": "pexels_12698625",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels_12698625.jpg",
+    "filename": "pexels_12698625.jpg",
+    "sha256": "d5a2d501a1379cb2554b5a0f53125d56a035b0da9b6a6f5fab001c82a5436654",
+    "width": 2661,
+    "height": 3992
+  },
+  {
+    "id": "pexels_2277379",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels_2277379.jpg",
+    "filename": "pexels_2277379.jpg",
+    "sha256": "f731345ba95265c48a8ee8d5abba79d4c3613f39329c22b0df6546cb55ac700b",
+    "width": 4873,
+    "height": 3249
+  },
+  {
+    "id": "pexels_28191287",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels_28191287.jpg",
+    "filename": "pexels_28191287.jpg",
+    "sha256": "f5ad623450eabcf456af75908c24996ec0c91a8098e72ddeed08972c8685af04",
+    "width": 4585,
+    "height": 3057
+  },
+  {
+    "id": "pexels_30206077",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels_30206077.jpg",
+    "filename": "pexels_30206077.jpg",
+    "sha256": "23ddd7ad1b67b2d76df923f413c5b0ca4146e9bc6683934dc7b69b8e61f3a088",
+    "width": 4000,
+    "height": 6000
+  },
+  {
+    "id": "pexels_4784697",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels_4784697.jpg",
+    "filename": "pexels_4784697.jpg",
+    "sha256": "b20011116a9a67a758eb266e3f5d66bd6a16c1c222875fb5319af6c3ca5d9031",
+    "width": 9000,
+    "height": 7199
+  },
+  {
+    "id": "pexels_4819655",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels_4819655.jpg",
+    "filename": "pexels_4819655.jpg",
+    "sha256": "dafe7fd4448c1edefefc3ad5f6b945143b3a5eaaf41ad0d44f76dc4ff81fda44",
+    "width": 3360,
+    "height": 5040
+  },
+  {
+    "id": "pexels_4900564",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels_4900564.jpg",
+    "filename": "pexels_4900564.jpg",
+    "sha256": "c6600a15b2f282548e0a5c9e85e4fc85bbd8e527c3995aa9990aa41517c2335d",
+    "width": 3561,
+    "height": 2356
+  },
+  {
+    "id": "pexels_5096831",
+    "path": "/kaggle/input/datasets/yairkarshigev/real-beach-people-images/pexels_5096831.jpg",
+    "filename": "pexels_5096831.jpg",
+    "sha256": "16f9ec492b8d4f1ce0cb89cb8f80fbfa32ff6cc5250a3ea1a9da7b4bb393fb62",
+    "width": 6000,
+    "height": 4000
+  }
+]

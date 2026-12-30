@@ -1,0 +1,46 @@
+{
+  "model": {
+    "handle": "rameezakther/enhanced-yolov8-l-on-seadronessee/pytorch/v1/6",
+    "file": "last.pt",
+    "loaded_path": "/kaggle/input/models/rameezakther/enhanced-yolov8-l-on-seadronessee/pytorch/v1/6/last.pt",
+    "download_source": "attached exact model/version",
+    "sha256": "2026d72162e22c27cf541354af5e760f044f2d8507d2dad9960b7fd2610b61cf",
+    "bytes": 146568729,
+    "names": {
+      "0": "swimmer",
+      "1": "swimmer with life jacket",
+      "2": "boat"
+    },
+    "person_class_ids": [
+      0,
+      1
+    ],
+    "ignored_class_ids": [
+      2
+    ],
+    "detect_heads": [
+      {
+        "module": "model.24",
+        "type": "Detect",
+        "nc": 3,
+        "nl": 3
+      },
+      {
+        "module": "model.25",
+        "type": "Detect",
+        "nc": 3,
+        "nl": 1
+      }
+    ],
+    "classification_scope": "person localization only; no distress classifier",
+    "inference": "Author-style standard Ultralytics predict; no added head fusion/tracker"
+  },
+  "images": 10,
+  "sizes": [
+    640,
+    1344
+  ],
+  "conf": 0.25,
+  "evaluation": "qualitative only; no ground-truth annotations; no accuracy or recall calculated",
+  "signature": "5b3110e47383df61a097ba4870d8762ef337a3f9abc90d6e0f73c7544d9e1687"
+}

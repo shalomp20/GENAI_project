@@ -1,0 +1,8 @@
+{
+  "weights": "/kaggle/input/datasets/yairkarshigev/run-b-real-beach-comparison-input/runB_best.pt",
+  "sha256": "e77ea571b055001440826303f6aaeacb43b30b9f94e81965975689a0c7c2ec5f",
+  "names": {
+    "0": "swimmer",
+    "1": "distress"
+  }
+}
